@@ -5,7 +5,7 @@
 **Tagline:** *From the loom, before the finish.*  
 **Origin:** Humanity Founders Hackathon
 
-**Live link:** [greige-b4rji4cdn-mayuri8.vercel.app](greige-b4rji4cdn-mayuri8.vercel.app)
+**Live link:** [Greige - B2B Textile Marketplace](https://greige-b4rji4cdn-mayuri8.vercel.app/)
 
 ---
 
