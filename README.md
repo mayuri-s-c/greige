@@ -1,4 +1,4 @@
-# GREIGE – AI-Assisted B2B Textile Marketplace [Live Link](https://greige-b4rji4cdn-mayuri8.vercel.app/)
+# GREIGE – AI-Assisted B2B Textile Marketplace [[Live project link](https://greige-b4rji4cdn-mayuri8.vercel.app/)]
 
 *A B2B textile marketplace prototype — From the loom, before the finish.*
 
